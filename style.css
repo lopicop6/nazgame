@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow:hidden;display:grid;place-items:center;padding:18px;background:radial-gradient(ellipse at 50% 110%,#3b0b31,#140918 48%,#08060d);color:#fff2fb;font-family:Arial,sans-serif}
+.stars{position:fixed;inset:0;pointer-events:none;opacity:.6;background-image:radial-gradient(1px 1px at 15% 20%,#fff 98%,transparent),radial-gradient(1px 1px at 75% 32%,#fff 98%,transparent),radial-gradient(1px 1px at 42% 78%,#fff 98%,transparent);background-size:180px 180px,230px 230px,200px 200px}
+.card{position:relative;z-index:1;width:min(440px,94vw);padding:38px 24px;text-align:center;border-radius:28px;background:rgba(31,15,34,.9);border:1px solid #ff8bcb44;box-shadow:0 20px 70px #0008,0 0 45px #f02b8b22}
+.heart{font-size:48px;color:#ff5ba9;text-shadow:0 0 24px #ff3b9c;margin-bottom:12px}
+h1{color:#ff8cc7;font-size:clamp(27px,7vw,36px);margin:14px 0}
+h2{font-size:23px;line-height:1.4;margin:25px 0}
+.eyebrow{color:#d99abd;text-transform:uppercase;letter-spacing:2px;font-size:11px}
+.muted{color:#c9aec3;line-height:1.7;font-size:15px}
+button{cursor:pointer;font-size:16px;font-weight:bold;border:0}
+.yes{margin-top:25px;padding:16px 38px;border-radius:999px;color:white;background:linear-gradient(100deg,#f02d9a,#ff3e68);box-shadow:0 8px 28px #f02d9a55}
+.no{position:fixed;z-index:5;left:62%;top:72%;padding:13px 27px;border-radius:999px;color:white;background:#514657;border:1px solid #a58ba4;transition:left .13s,top .13s}
+.hidden{display:none!important}
+.places{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
+.place{min-height:105px;border-radius:18px;color:#ffe8f5;background:linear-gradient(145deg,#542044,#302044);border:1px solid #a94d83;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;transition:.2s}
+.place:first-letter{font-size:28px}.place:hover{transform:translateY(-4px);background:#71305a}
+.final-heart{font-size:62px;margin:10px}.chosen{color:#ff9dcc;font-size:21px;font-weight:bold;margin:25px 0}.signature{color:#ff8cc7;font-weight:bold;margin:25px 0}
+.heart-float{position:fixed;bottom:-30px;color:#ff70b7;pointer-events:none;animation:rise 6s linear forwards}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:420px){.card{padding:30px 18px}.place{font-size:14px;min-height:96px}.no{top:82%}}

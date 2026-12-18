@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Для Назым ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars"></div><div id="hearts"></div>
+<main class="card">
+  <div class="heart">♥</div>
+  <section id="questionScreen">
+    <p class="eyebrow">Маленький вопрос для тебя</p>
+    <h1>Назым Болатова 💗</h1>
+    <h2>Пойдёшь гулять со мной?</h2>
+    <p class="muted">Выбирай ответ 😊</p>
+    <button id="yesBtn" class="yes">Да ❤️</button>
+  </section>
+  <section id="placeScreen" class="hidden">
+    <p class="eyebrow">Ура! Я очень рад 💕</p>
+    <h1>Куда пойдём?</h1>
+    <p class="muted">Выбирай, как тебе больше хочется</p>
+    <div class="places">
+      <button class="place" data-place="На каток ⛸️">⛸️<b>На каток</b></button>
+      <button class="place" data-place="В кафешку ☕">☕<b>В кафешку</b></button>
+      <button class="place" data-place="Просто погулять 🌙">🌙<b>Просто погулять</b></button>
+      <button class="place" data-place="Что-то другое 💗">✨<b>Что-то другое</b></button>
+    </div>
+  </section>
+  <section id="finalScreen" class="hidden">
+    <div class="final-heart">💖</div>
+    <p class="eyebrow">Отличный выбор!</p><h1>Договорились!</h1>
+    <p id="chosenPlace" class="chosen"></p>
+    <p class="muted">Главное, чтобы тебе было комфортно. Буду ждать нашей прогулки!</p>
+    <p class="signature">От Аслана для Назым ❤️</p>
+    <button id="restartBtn" class="yes">Сначала ↻</button>
+  </section>
+</main>
+<button id="noBtn" class="no">Нет 🙈</button>
+<script src="script.js"></script>
+</body>
+</html>
